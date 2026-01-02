@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>¿Qué Rey Mago eres?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>¿Qué Rey Mago eres?</h1>
+    <h2>👑 Encuentra al Falleret de cada Rey Mago</h2>
+    <p>Selecciona al Falleret que corresponde al Rey Mago de la imagen.</p>
+    <p><strong>Aciertos:</strong> <span id="puntuacion">0</span></p>
+  </header>
+
+  <main id="juego-contenedor">
+    <section id="padre-target">
+      <h3>El Rey Mago</h3>
+      <img id="foto-rey" class="foto-principal" src="" alt="Foto del Rey Mago">
+    </section>
+
+    <section id="opciones-hijos">
+      <h3>Opciones Fallerets</h3>
+      <div id="cuadricula-opciones"></div>
+      <div id="controles">
+        <button id="btn-comprobar" disabled>Comprobar Pareja</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
